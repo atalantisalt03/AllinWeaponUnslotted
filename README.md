@@ -13,7 +13,7 @@ These changes are sent only to the game client. Server-side bot generation keeps
 
 ## Compatibility with SPT versions
 
-4.1.2 - current target version
+5.0.1 - current target version (ported from 4.1.2)
 
 ## Credits
 
