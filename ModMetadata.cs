@@ -4,7 +4,7 @@ namespace AllinWeaponUnslotted;
 
 public record ModMetadata : IModMetadata
 {
-    public string ModGuid { get; init; } = "com.szonszczyk.allinweaponunslotted";
+    public string ModGuid { get; init; } = "com.szonszczyk.allinweaponunslotted2";
     public string Name { get; init; } = "All In Weapon: Unslotted";
     public string Author { get; init; } = "Szonszczyk";
     public List<string>? Contributors { get; init; }
